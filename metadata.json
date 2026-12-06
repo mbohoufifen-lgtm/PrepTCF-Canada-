@@ -1,0 +1,6 @@
+{
+  "name": "PrepTCF Canada - Simulateur Examen & Annales 2018-2026",
+  "description": "Simulateur officiel de l'examen TCF Canada avec voix authentiques en compréhension orale, textes réels, et sujets d'expression écrite et orale des 8 dernières années.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
